@@ -30,7 +30,7 @@ pipeline{
         stage('Containerisation'){
             steps{
                 sh '''
-                docker run -it -d --name c8 -p 9008:8080 shishiragowda20/project-1
+                docker run -it -d --name c9 -p 9008:8080 shishiragowda20/project-1
                 '''
             }
         }
